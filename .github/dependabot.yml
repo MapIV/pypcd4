@@ -1,12 +1,20 @@
 version: 2
 updates:
   - package-ecosystem: "github-actions"
+    labels:
+      - "dependencies"
+      - "github_actions"
+      - "rd/chore"
     directory: "/"
     schedule:
       interval: "weekly"
     cooldown:
       default-days: 7
   - package-ecosystem: "uv"
+    labels:
+      - "dependencies"
+      - "python:uv"
+      - "rd/chore"
     directory: "/"
     schedule:
       interval: "weekly"
